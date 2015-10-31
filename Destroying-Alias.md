@@ -1,3 +1,3 @@
-To generate alias, aka destroy hello
+To generate alias, `aka destroy hello`
 
-Shorten: aka d hello
+Shorten: `aka d hello`
